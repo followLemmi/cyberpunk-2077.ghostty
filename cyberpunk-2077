@@ -1,0 +1,29 @@
+# Cyberpunk 2077 theme for Ghostty
+# Based on https://github.com/lemsoft/cyberpunk-2077.nvim
+
+# Normal colors (0-7)
+palette = 0=#272932
+palette = 1=#ff5555
+palette = 2=#1AC5B0
+palette = 3=#FDF500
+palette = 4=#9370DB
+palette = 5=#CB1DCD
+palette = 6=#37EBF3
+palette = 7=#D1C5C0
+
+# Bright colors (8-15)
+palette = 8=#454759
+palette = 9=#710000
+palette = 10=#37EBF3
+palette = 11=#b8b000
+palette = 12=#E455AE
+palette = 13=#E455AE
+palette = 14=#37EBF3
+palette = 15=#D1C5C0
+
+background = 1a1b22
+foreground = D1C5C0
+cursor-color = 37EBF3
+cursor-text = 1a1b22
+selection-background = 454759
+selection-foreground = D1C5C0
